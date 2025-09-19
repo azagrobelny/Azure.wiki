@@ -1,5 +1,6 @@
- a. Describe the benefits of high availability in the cloud
- b. Describe the benefits of scalability in the cloud
+  a. *Describe the benefits of high availability in the cloud*
+
+  b. *Describe the benefits of scalability in the cloud*
             * accommodate system to increasing demand to adding or removing resources
             * Vertical Scaling - add more resources to single server, has a limit of resources
             * Horizontal Scaling - add more servers to system, no limit            
