@@ -117,12 +117,13 @@ c. Describe sovereign regions
            - Rules base on source IP, source port, destination IP, destination port, protocol
            - Rules have priorities.Highest rule is the one thaht applies.
 
-
 <img width="507" height="253" alt="obraz" src="https://github.com/user-attachments/assets/a53d1d40-38ed-43fa-a64e-02c1a0e365d1" />
 
 
-        * Peering
-           - 
+        # Peering
+           - By default connection between subnets is block
+           - Connections two subnets together called peering
+           
 
         * Azure DNS
         * Azure VPN Gateway
